@@ -1,4 +1,9 @@
 ## Feature Requests
 
--  Add support for `preview.html` file that overrides `markup.html` allowing template languages to be used in the markup file. ([#3](https://github.com/NoDivide/astrum/issues/3))
--  Add support for live reload. ([#5](https://github.com/NoDivide/astrum/issues/5))
+- Add support for `preview.html` file that overrides `markup.html` allowing template languages to be used in the markup file. ([#3](https://github.com/NoDivide/astrum/issues/3))
+- Add support for live reload. ([#5](https://github.com/NoDivide/astrum/issues/5))
+- Add update-notifier to prompt users of new updates (https://www.npmjs.com/package/update-notifier)
+- Add command-line management for pages
+- Add command-line management for component options
+- Add facility to set sample_background_color on a per component basis
+- Add facility to include analytics for pattern library
