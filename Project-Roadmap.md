@@ -7,3 +7,4 @@
 - Add command-line management for component options
 - Add facility to set sample_background_color on a per component basis
 - Add facility to include analytics for pattern library
+- Add rgba support to color component types ([#16](https://github.com/NoDivide/astrum/issues/16))
