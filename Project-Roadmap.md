@@ -9,3 +9,4 @@
 - Add facility to include analytics for pattern library
 - Add rgba support to color component types ([#16](https://github.com/NoDivide/astrum/issues/16))
 - Component embedding within other components ([#19](https://github.com/NoDivide/astrum/issues/19))
+- Add `astrum serve` command that launches a simple node.js server ([#12](https://github.com/NoDivide/astrum/issues/12))
