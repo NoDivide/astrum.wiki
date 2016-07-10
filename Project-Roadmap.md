@@ -1,5 +1,6 @@
 ## Feature Requests
 
+- Add ability to determine astrum version from command line ([#22](https://github.com/NoDivide/astrum/issues/22))
 - Add support for `preview.html` file that overrides `markup.html` allowing template languages to be used in the markup file. ([#3](https://github.com/NoDivide/astrum/issues/3))
 - Add support for live reload. ([#5](https://github.com/NoDivide/astrum/issues/5))
 - Add update-notifier to prompt users of new updates (https://www.npmjs.com/package/update-notifier)
