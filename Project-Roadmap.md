@@ -12,3 +12,4 @@
 - Component embedding within other components ([#19](https://github.com/NoDivide/astrum/issues/19))
 - Add `astrum serve` command that launches a simple node.js server ([#12](https://github.com/NoDivide/astrum/issues/12))
 - Remove resizing mask as this is now a deprecated feature that's no longer needed ([#21](https://github.com/NoDivide/astrum/issues/21))
+- Facility to initialise Astrum into a pre-existing folder. ([#23](https://github.com/NoDivide/astrum/issues/23))
