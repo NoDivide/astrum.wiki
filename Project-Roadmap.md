@@ -15,3 +15,4 @@
 - Facility to initialise Astrum into a pre-existing folder. ([#23](https://github.com/NoDivide/astrum/issues/23))
 - Add custom text to color variables ([#25](https://github.com/NoDivide/astrum/issues/25))
 - Facility to disabled sample previews an auto show code samples ([#26](https://github.com/NoDivide/astrum/issues/26))
+- Improvement documentation facilities ([#31](https://github.com/NoDivide/astrum/issues/31))
