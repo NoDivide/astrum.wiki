@@ -16,4 +16,4 @@
 - Add custom text to color variables ([#25](https://github.com/NoDivide/astrum/issues/25))
 - Facility to disabled sample previews an auto show code samples ([#26](https://github.com/NoDivide/astrum/issues/26))
 - Improvement documentation facilities ([#31](https://github.com/NoDivide/astrum/issues/31))
-- Add 'force' update facility for in the event that damaged files need replacing
+- ~~Add 'force' update facility for in the event that damaged files need replacing~~
