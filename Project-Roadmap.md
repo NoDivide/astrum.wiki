@@ -17,3 +17,4 @@
 - Facility to disabled sample previews an auto show code samples ([#26](https://github.com/NoDivide/astrum/issues/26))
 - Improvement documentation facilities ([#31](https://github.com/NoDivide/astrum/issues/31))
 - ~~Add 'force' update facility for in the event that damaged files need replacing~~
+- Extended functionality for color components ([#35](https://github.com/NoDivide/astrum/issues/35))
