@@ -18,3 +18,4 @@
 - Improvement documentation facilities ([#31](https://github.com/NoDivide/astrum/issues/31))
 - ~~Add 'force' update facility for in the event that damaged files need replacing~~ :white_check_mark:
 - Extended functionality for color components ([#35](https://github.com/NoDivide/astrum/issues/35))
+- Add facility to hide toggle hide sidebar ([#38](https://github.com/NoDivide/astrum/issues/38))
