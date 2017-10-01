@@ -1,1 +1,1 @@
-Check out our [Development Roadmap](https://trello.com/b/HVvM0YAb/astrum-development-roadmap) and vote for the features you'd like to see most in Astrum.
+Check out our [Development Roadmap](https://github.com/NoDivide/astrum/projects/2) and vote for the features you'd like to see most in Astrum.
